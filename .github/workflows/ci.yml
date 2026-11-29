@@ -26,7 +26,7 @@ jobs:
           name: jacoco-${{ matrix.service }}
           path: ${{ matrix.service }}/target/site/jacoco
           if-no-files-found: ignore
-  deploy: #OOOPSSS habe vergessen deploy hinzufügen von 5.2
+  deploy: 
     needs: test
     runs-on: ubuntu-latest
     steps:
