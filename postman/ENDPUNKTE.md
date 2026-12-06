@@ -1,0 +1,8 @@
+GET /api/games (alle Spiele abrufen)
+POST /api/games (neues Spiel erfassen)
+GET /api/games/:id (Spiel per ID holen)
+PUT /api/games/:id (Spiel bearbeiten)
+DELETE  /api/games/:id (Spiel löschen)
+GET /api/games/search?title= (Spiel nach Titel suchen)
+GET /api/steam/search?term= (Spiel über Steam API suchen)
+GET /api/steam/game/:appId (Spiel über ID abrufen via Steam API)
